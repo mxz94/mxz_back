@@ -270,6 +270,15 @@ def get_to_generate_issues(repo, issue_number=None):
 def check_dir(dir:str):
     if not os.path.exists(dir):
         os.makedirs(dir)
+
+def ensure_date_in_title(issue):
+    """标题没有 YYYY-MM-DD 前缀时，用（北京时间）创建日期补上。"""
+    title = f"{issue.title.replace('/', '-').replace(' ', '.')}"
+    if re.match(r"^\d{4}-\d{2}-\d{2}", title):
+        return title
+    date = (issue.created_at + timedelta(hours=8)).strftime("%Y-%m-%d")
+    return f"{date}({title})"
+
 def main(token, repo_name, issue_number=None):
     user = Github(token)
     me = user.get_user().login
@@ -286,8 +295,11 @@ def main(token, repo_name, issue_number=None):
             DIR = TABLE_DIR.get("朝花夕拾")
         if len(labels) > 0 and "成长日记" in [label.name for label in labels]:
             DIR = TABLE_DIR.get("成长日记")
-        if issue.title.startswith("202") and TABLE_DIR.get(issue.title[:4]):
-            DIR = TABLE_DIR.get(issue.title[:4])
+        # 标题没带日期时按创建时间补上，避免落入已移除的 note 目录
+        if issue.title != "关于我":
+            issue_title = ensure_date_in_title(issue)
+            if TABLE_DIR.get(issue_title[:4]):
+                DIR = TABLE_DIR.get(issue_title[:4])
         check_dir( DIR["dir"])
         check_dir( DIR["img"])
         save_issue(issue, me)
@@ -483,27 +495,30 @@ def add_blog_to_typeco(md_name):
 
 
 def save_issue(issue, me):
-    # 将datetime对象转为"北京时间"
-    title = f"{issue.title.replace('/', '-').replace(' ', '.')}"
-    if title == "关于我":
+    if issue.title == "关于我":
         add_cv(issue)
         return
-    #  判断title是否包含时间
+    # 标题没带日期时，用北京时间创建日期补上，形如 2026-12-03(标题)
+    title = ensure_date_in_title(issue)
+    # 将datetime对象转为"北京时间"
     dt = (issue.created_at + timedelta(hours=8)).strftime("%Y-%m-%d %H:%M:%S")
-    if title.startswith("202") and len(title) > 10 and title[0:10].count("-") == 2 and not dt.startswith(issue.title[0:10]):
+    # 标题里带了日期且和创建时间不一致时，以标题日期为准
+    if not dt.startswith(title[0:10]):
         dt = title[0:10] + " " + dt[11:]
     temp = template.format(dt, title, title)
-    md_name = os.path.join(
-        DIR["dir"], f"{issue.title.replace('/', '-').replace(' ', '.')}.md"
-    )
-    labels = issue.labels
+    md_name = os.path.join(DIR["dir"], f"{title}.md")
+    # tags 保留 issue 的 label，并确保带上标题年份；Astro schema 要求 tags 唯一，需去重
+    year = title[:4]
+    tags = [l.name for l in issue.labels]
+    if year.isdigit() and len(year) == 4 and year not in tags:
+        tags.append(year)
     with open(md_name, "w", encoding="utf-8") as f:
         f.write(temp)
         f.write("\n")
-        if len(labels) > 0:
+        if tags:
             f.write('''tags:\n''')
-        for l in labels:
-            f.write(f'- "{l.name}"\n')
+        for tag in tags:
+            f.write(f'- "{tag}"\n')
         f.write("---\n")
         f.write("\n")
         # if not is_year:
