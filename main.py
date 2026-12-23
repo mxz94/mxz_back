@@ -271,14 +271,6 @@ def check_dir(dir:str):
     if not os.path.exists(dir):
         os.makedirs(dir)
 
-def ensure_date_in_title(issue):
-    """标题没有 YYYY-MM-DD 前缀时，用（北京时间）创建日期补上。"""
-    title = f"{issue.title.replace('/', '-').replace(' ', '.')}"
-    if re.match(r"^\d{4}-\d{2}-\d{2}", title):
-        return title
-    date = (issue.created_at + timedelta(hours=8)).strftime("%Y-%m-%d")
-    return f"{date}({title})"
-
 def main(token, repo_name, issue_number=None):
     user = Github(token)
     me = user.get_user().login
@@ -286,25 +278,20 @@ def main(token, repo_name, issue_number=None):
     to_generate_issues = get_to_generate_issues(repo, issue_number)
     for issue in to_generate_issues:
         labels = issue.labels
-        no_finish = len(labels) > 0 and "no_finish" in [label.name for label in labels]
-        if no_finish:
+        label_names = [label.name for label in labels]
+        if "no_finish" in label_names:
             continue
         global DIR
         DIR = TABLE_DIR["note"]
-        if len(labels) > 0 and "朝花夕拾" in [label.name for label in labels]:
-            DIR = TABLE_DIR.get("朝花夕拾")
-        if len(labels) > 0 and "成长日记" in [label.name for label in labels]:
-            DIR = TABLE_DIR.get("成长日记")
-        # 标题没带日期时按创建时间补上，避免落入已移除的 note 目录
-        if issue.title != "关于我":
-            issue_title = ensure_date_in_title(issue)
-            if TABLE_DIR.get(issue_title[:4]):
-                DIR = TABLE_DIR.get(issue_title[:4])
-        # label 为年份时直接定向到对应年度目录（优先于标题推断）
-        for label in labels:
-            if label.name in TABLE_DIR and label.name[:4].isdigit():
-                DIR = TABLE_DIR[label.name]
+        # 目录完全由 label 决定，不给标题补日期
+        for name in label_names:
+            if name in TABLE_DIR and name[:4].isdigit():
+                DIR = TABLE_DIR[name]
                 break
+        if "朝花夕拾" in label_names:
+            DIR = TABLE_DIR["朝花夕拾"]
+        if "成长日记" in label_names:
+            DIR = TABLE_DIR["成长日记"]
         check_dir( DIR["dir"])
         check_dir( DIR["img"])
         save_issue(issue, me)
@@ -503,20 +490,17 @@ def save_issue(issue, me):
     if issue.title == "关于我":
         add_cv(issue)
         return
-    # 标题没带日期时，用北京时间创建日期补上，形如 2026-12-03(标题)
-    title = ensure_date_in_title(issue)
+    # 标题保持 issue 原样，仅清洗路径非法字符；目录与 tags 只由 label 决定
+    title = issue.title.replace('/', '-').replace(' ', '.')
     # 将datetime对象转为"北京时间"
     dt = (issue.created_at + timedelta(hours=8)).strftime("%Y-%m-%d %H:%M:%S")
-    # 标题里带了日期且和创建时间不一致时，以标题日期为准
-    if not dt.startswith(title[0:10]):
+    # 标题自带 YYYY-MM-DD 前缀时，以标题日期为准
+    if re.match(r"^\d{4}-\d{2}-\d{2}", title) and not dt.startswith(title[0:10]):
         dt = title[0:10] + " " + dt[11:]
     temp = template.format(dt, title, title)
     md_name = os.path.join(DIR["dir"], f"{title}.md")
-    # tags 保留 issue 的 label，并确保带上标题年份；Astro schema 要求 tags 唯一，需去重
-    year = title[:4]
-    tags = [l.name for l in issue.labels]
-    if year.isdigit() and len(year) == 4 and year not in tags:
-        tags.append(year)
+    # tags 只取 issue 的 label，去重以满足 Astro schema
+    tags = list(dict.fromkeys(l.name for l in issue.labels))
     with open(md_name, "w", encoding="utf-8") as f:
         f.write(temp)
         f.write("\n")
