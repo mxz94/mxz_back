@@ -63,7 +63,7 @@
 				"is_dark": true
 			},
 			"controversy_reason": "",
-			"cover_url": "https://dou.img.lithub.cc/movie/3793023.jpg",
+			"cover_url": "https://dou-img.imnerd.org/movie/3793023.jpg",
 			"directors": [
 				{
 					"name": "拉吉库马尔·希拉尼"
@@ -74,7 +74,7 @@
 				"喜剧",
 				"爱情"
 			],
-			"has_linewatch": true,
+			"has_linewatch": false,
 			"honor_infos": [
 				{
 					"kind": "movie",
@@ -95,7 +95,7 @@
 				"2011-12-08(中国大陆)"
 			],
 			"rating": {
-				"count": 2113896,
+				"count": 2117273,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.2
@@ -246,7 +246,7 @@
 				"is_dark": true
 			},
 			"controversy_reason": "",
-			"cover_url": "https://dou.img.lithub.cc/movie/36323224.jpg",
+			"cover_url": "https://dou-img.imnerd.org/movie/36323224.jpg",
 			"directors": [
 				{
 					"name": "布莱恩·柯克"
@@ -270,9 +270,9 @@
 			"honor_infos": [
 				{
 					"kind": "tv",
-					"rank": 7,
-					"title": "豆瓣2024评分最高英美新剧",
-					"uri": "douban://douban.com/subject_collection/EC5U7O7WY?type=rank&category=movie&rank_type=year"
+					"rank": 18,
+					"title": "高分经典欧洲剧榜",
+					"uri": "douban://douban.com/subject_collection/ECZY5KBOQ?type=rank&category=movie&rank_type=tv_genre"
 				}
 			],
 			"id": "36323224",
@@ -287,7 +287,7 @@
 				"2024-11-07(美国)"
 			],
 			"rating": {
-				"count": 193372,
+				"count": 195051,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.8
@@ -439,7 +439,7 @@
 				"is_dark": true
 			},
 			"controversy_reason": "",
-			"cover_url": "https://dou.img.lithub.cc/movie/10463953.jpg",
+			"cover_url": "https://dou-img.imnerd.org/movie/10463953.jpg",
 			"directors": [
 				{
 					"name": "莫滕·泰杜姆"
@@ -454,7 +454,7 @@
 			"honor_infos": [
 				{
 					"kind": "movie",
-					"rank": 157,
+					"rank": 158,
 					"title": "豆瓣电影Top250",
 					"uri": "douban://douban.com/subject_collection/movie_top250"
 				}
@@ -471,7 +471,7 @@
 				"2015-07-21(中国大陆)"
 			],
 			"rating": {
-				"count": 734218,
+				"count": 735254,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.8
@@ -486,8 +486,8 @@
 			"vendor_desc": "",
 			"vendor_icons": [
 				"https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
-				"https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png",
-				"https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png"
+				"https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png",
+				"https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png"
 			],
 			"year": "2014"
 		},
@@ -570,7 +570,7 @@
 				"is_dark": true
 			},
 			"controversy_reason": "",
-			"cover_url": "https://dou.img.lithub.cc/movie/1293182.jpg",
+			"cover_url": "https://dou-img.imnerd.org/movie/1293182.jpg",
 			"directors": [
 				{
 					"name": "西德尼·吕美特"
@@ -600,7 +600,7 @@
 				"1957-04-10(美国)"
 			],
 			"rating": {
-				"count": 594347,
+				"count": 596067,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.4
@@ -708,7 +708,7 @@
 				"is_dark": true
 			},
 			"controversy_reason": "",
-			"cover_url": "https://dou.img.lithub.cc/movie/1292365.jpg",
+			"cover_url": "https://dou-img.imnerd.org/movie/1292365.jpg",
 			"directors": [
 				{
 					"name": "张艺谋"
@@ -740,7 +740,7 @@
 				"1994-06-30(中国香港)"
 			],
 			"rating": {
-				"count": 991129,
+				"count": 992958,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.3
@@ -876,7 +876,7 @@
 				"is_dark": true
 			},
 			"controversy_reason": "",
-			"cover_url": "https://dou.img.lithub.cc/movie/2131459.jpg",
+			"cover_url": "https://dou-img.imnerd.org/movie/2131459.jpg",
 			"directors": [
 				{
 					"name": "安德鲁·斯坦顿"
@@ -908,7 +908,7 @@
 				"2026-08-19(中国大陆)"
 			],
 			"rating": {
-				"count": 1533820,
+				"count": 1536718,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.3
@@ -923,8 +923,8 @@
 			"vendor_desc": "",
 			"vendor_icons": [
 				"https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
-				"https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png",
-				"https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png"
+				"https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png",
+				"https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png"
 			],
 			"year": "2008"
 		},
@@ -988,7 +988,7 @@
 				"is_dark": true
 			},
 			"controversy_reason": "",
-			"cover_url": "https://dou.img.lithub.cc/movie/1292064.jpg",
+			"cover_url": "https://dou-img.imnerd.org/movie/1292064.jpg",
 			"directors": [
 				{
 					"name": "彼得·威尔"
@@ -1019,7 +1019,7 @@
 				"1998-06-05(美国)"
 			],
 			"rating": {
-				"count": 2066791,
+				"count": 2071413,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.4
@@ -1034,8 +1034,8 @@
 			"vendor_desc": "",
 			"vendor_icons": [
 				"https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
-				"https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png",
-				"https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png"
+				"https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png",
+				"https://img2.doubanio.com/f/frodo/8e1b7f8b48804cf759fc411e75d62c5ffd4f8f42/pics/vendors/migu_video.png"
 			],
 			"year": "1998"
 		},
@@ -1159,7 +1159,7 @@
 				"is_dark": true
 			},
 			"controversy_reason": "",
-			"cover_url": "https://dou.img.lithub.cc/movie/3541415.jpg",
+			"cover_url": "https://dou-img.imnerd.org/movie/3541415.jpg",
 			"directors": [
 				{
 					"name": "克里斯托弗·诺兰"
@@ -1191,7 +1191,7 @@
 				"2010-09-01(中国大陆)"
 			],
 			"rating": {
-				"count": 2371516,
+				"count": 2375506,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.4
@@ -1206,8 +1206,8 @@
 			"vendor_desc": "",
 			"vendor_icons": [
 				"https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
-				"https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png",
-				"https://img2.doubanio.com/f/frodo/8e1b7f8b48804cf759fc411e75d62c5ffd4f8f42/pics/vendors/migu_video.png"
+				"https://img2.doubanio.com/f/frodo/8e1b7f8b48804cf759fc411e75d62c5ffd4f8f42/pics/vendors/migu_video.png",
+				"https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png"
 			],
 			"year": "2010"
 		},
@@ -1340,7 +1340,7 @@
 				"is_dark": true
 			},
 			"controversy_reason": "",
-			"cover_url": "https://dou.img.lithub.cc/movie/1889243.jpg",
+			"cover_url": "https://dou-img.imnerd.org/movie/1889243.jpg",
 			"directors": [
 				{
 					"name": "克里斯托弗·诺兰"
@@ -1372,7 +1372,7 @@
 				"2014-11-12(中国大陆)"
 			],
 			"rating": {
-				"count": 2244327,
+				"count": 2249852,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.4
@@ -1387,8 +1387,8 @@
 			"vendor_desc": "",
 			"vendor_icons": [
 				"https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
-				"https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png",
-				"https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png"
+				"https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png",
+				"https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png"
 			],
 			"year": "2014"
 		},
@@ -1465,7 +1465,7 @@
 				"is_dark": true
 			},
 			"controversy_reason": "",
-			"cover_url": "https://dou.img.lithub.cc/movie/6985810.jpg",
+			"cover_url": "https://dou-img.imnerd.org/movie/6985810.jpg",
 			"directors": [
 				{
 					"name": "托马斯·温特伯格"
@@ -1495,7 +1495,7 @@
 				"2012-05-20(戛纳电影节)"
 			],
 			"rating": {
-				"count": 484570,
+				"count": 485856,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.1
@@ -1510,8 +1510,8 @@
 			"vendor_desc": "",
 			"vendor_icons": [
 				"https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
-				"https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png",
-				"https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png"
+				"https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png",
+				"https://img2.doubanio.com/f/frodo/8e1b7f8b48804cf759fc411e75d62c5ffd4f8f42/pics/vendors/migu_video.png"
 			],
 			"year": "2012"
 		},
@@ -1672,7 +1672,7 @@
 				"is_dark": true
 			},
 			"controversy_reason": "",
-			"cover_url": "https://dou.img.lithub.cc/movie/1291571.jpg",
+			"cover_url": "https://dou-img.imnerd.org/movie/1291571.jpg",
 			"directors": [
 				{
 					"name": "彼得·杰克逊"
@@ -1704,7 +1704,7 @@
 				"2002-04-04(中国大陆)"
 			],
 			"rating": {
-				"count": 981625,
+				"count": 983915,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.1
@@ -1720,7 +1720,7 @@
 			"vendor_icons": [
 				"https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
 				"https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png",
-				"https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png"
+				"https://img2.doubanio.com/f/frodo/8e1b7f8b48804cf759fc411e75d62c5ffd4f8f42/pics/vendors/migu_video.png"
 			],
 			"year": "2001"
 		},
@@ -1892,7 +1892,7 @@
 				"is_dark": false
 			},
 			"controversy_reason": "",
-			"cover_url": "https://dou.img.lithub.cc/movie/1292720.jpg",
+			"cover_url": "https://dou-img.imnerd.org/movie/1292720.jpg",
 			"directors": [
 				{
 					"name": "罗伯特·泽米吉斯"
@@ -1923,7 +1923,7 @@
 				"1994-06-23(洛杉矶首映)"
 			],
 			"rating": {
-				"count": 2471657,
+				"count": 2475599,
 				"max": 10,
 				"star_count": 5,
 				"value": 9.5
@@ -1938,8 +1938,8 @@
 			"vendor_desc": "",
 			"vendor_icons": [
 				"https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
-				"https://img2.doubanio.com/f/frodo/8e1b7f8b48804cf759fc411e75d62c5ffd4f8f42/pics/vendors/migu_video.png",
-				"https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png"
+				"https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png",
+				"https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png"
 			],
 			"year": "1994"
 		},
@@ -2021,7 +2021,7 @@
 				"is_dark": true
 			},
 			"controversy_reason": "",
-			"cover_url": "https://dou.img.lithub.cc/movie/1306664.jpg",
+			"cover_url": "https://dou-img.imnerd.org/movie/1306664.jpg",
 			"directors": [
 				{
 					"name": "朴赞郁"
@@ -2052,7 +2052,7 @@
 				"2000-09-09(韩国)"
 			],
 			"rating": {
-				"count": 188746,
+				"count": 190814,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9
@@ -2146,7 +2146,7 @@
 				"is_dark": true
 			},
 			"controversy_reason": "",
-			"cover_url": "https://dou.img.lithub.cc/movie/4133814.jpg",
+			"cover_url": "https://dou-img.imnerd.org/movie/4133814.jpg",
 			"directors": [
 				{
 					"name": "林超贤"
@@ -2178,7 +2178,7 @@
 				"2010-08-24(中国大陆)"
 			],
 			"rating": {
-				"count": 156450,
+				"count": 156543,
 				"max": 10,
 				"star_count": 3.5,
 				"value": 7.4
@@ -2192,8 +2192,8 @@
 			"url": "https://movie.douban.com/subject/4133814/",
 			"vendor_desc": "",
 			"vendor_icons": [
-				"https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png",
-				"https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png"
+				"https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png",
+				"https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png"
 			],
 			"year": "2010"
 		},
@@ -2363,7 +2363,7 @@
 				"is_dark": true
 			},
 			"controversy_reason": "",
-			"cover_url": "https://dou.img.lithub.cc/movie/35588177.jpg",
+			"cover_url": "https://dou-img.imnerd.org/movie/35588177.jpg",
 			"directors": [
 				{
 					"name": "辛爽"
@@ -2395,7 +2395,7 @@
 				"2023-04-22(中国大陆)"
 			],
 			"rating": {
-				"count": 1209067,
+				"count": 1212340,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.4
@@ -2498,7 +2498,7 @@
 				"is_dark": true
 			},
 			"controversy_reason": "",
-			"cover_url": "https://dou.img.lithub.cc/movie/34927946.jpg",
+			"cover_url": "https://dou-img.imnerd.org/movie/34927946.jpg",
 			"directors": [
 				{
 					"name": "八田洋介"
@@ -2533,7 +2533,7 @@
 				"2021-10-15(日本)"
 			],
 			"rating": {
-				"count": 190505,
+				"count": 190660,
 				"max": 10,
 				"star_count": 4,
 				"value": 7.7
@@ -2623,7 +2623,7 @@
 				"is_dark": true
 			},
 			"controversy_reason": "",
-			"cover_url": "https://dou.img.lithub.cc/movie/25881778.jpg",
+			"cover_url": "https://dou-img.imnerd.org/movie/25881778.jpg",
 			"directors": [
 				{
 					"name": "沙漠"
@@ -2647,7 +2647,7 @@
 				"2021-05-20(中国大陆)"
 			],
 			"rating": {
-				"count": 160727,
+				"count": 160889,
 				"max": 10,
 				"star_count": 3,
 				"value": 6
@@ -2662,7 +2662,7 @@
 			"vendor_desc": "",
 			"vendor_icons": [
 				"https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
-				"https://img2.doubanio.com/f/frodo/8e1b7f8b48804cf759fc411e75d62c5ffd4f8f42/pics/vendors/migu_video.png",
+				"https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png",
 				"https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png"
 			],
 			"year": "2021"
@@ -2786,7 +2786,7 @@
 				"is_dark": true
 			},
 			"controversy_reason": "",
-			"cover_url": "https://dou.img.lithub.cc/movie/30292777.jpg",
+			"cover_url": "https://dou-img.imnerd.org/movie/30292777.jpg",
 			"directors": [
 				{
 					"name": "钟孟宏"
@@ -2818,7 +2818,7 @@
 				"2019-11-01(中国台湾)"
 			],
 			"rating": {
-				"count": 431685,
+				"count": 432541,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.6
@@ -2945,7 +2945,7 @@
 				"is_dark": true
 			},
 			"controversy_reason": "",
-			"cover_url": "https://dou.img.lithub.cc/movie/34902639.jpg",
+			"cover_url": "https://dou-img.imnerd.org/movie/34902639.jpg",
 			"directors": [
 				{
 					"name": "黄信尧"
@@ -2959,7 +2959,7 @@
 			"honor_infos": [
 				{
 					"kind": "movie",
-					"rank": 8,
+					"rank": 9,
 					"title": "中国台湾喜剧片榜",
 					"uri": "douban://douban.com/subject_collection/ECEAOX2BI?type=rank&category=movie&rank_type=film_genre"
 				}
@@ -2976,7 +2976,7 @@
 				"2020-11-20(中国台湾)"
 			],
 			"rating": {
-				"count": 138929,
+				"count": 139288,
 				"max": 10,
 				"star_count": 4,
 				"value": 7.9
@@ -3072,7 +3072,7 @@
 				"is_dark": true
 			},
 			"controversy_reason": "",
-			"cover_url": "https://dou.img.lithub.cc/movie/3813779.jpg",
+			"cover_url": "https://dou-img.imnerd.org/movie/3813779.jpg",
 			"directors": [
 				{
 					"name": "苏照彬"
@@ -3104,7 +3104,7 @@
 				"2010-09-28(中国大陆)"
 			],
 			"rating": {
-				"count": 258073,
+				"count": 258451,
 				"max": 10,
 				"star_count": 4,
 				"value": 7.7
@@ -3199,7 +3199,7 @@
 				"is_dark": true
 			},
 			"controversy_reason": "",
-			"cover_url": "https://dou.img.lithub.cc/movie/1295873.jpg",
+			"cover_url": "https://dou-img.imnerd.org/movie/1295873.jpg",
 			"directors": [
 				{
 					"name": "维托里奥·德西卡"
@@ -3213,7 +3213,7 @@
 			"honor_infos": [
 				{
 					"kind": "movie",
-					"rank": 17,
+					"rank": 15,
 					"title": "欧洲犯罪片榜",
 					"uri": "douban://douban.com/subject_collection/EC5QO2HUI?type=rank&category=movie&rank_type=film_genre"
 				}
@@ -3230,7 +3230,7 @@
 				"1948-11-24(意大利)"
 			],
 			"rating": {
-				"count": 126509,
+				"count": 126899,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.1
@@ -3370,7 +3370,7 @@
 				"is_dark": true
 			},
 			"controversy_reason": "",
-			"cover_url": "https://dou.img.lithub.cc/movie/1292052.jpg",
+			"cover_url": "https://dou-img.imnerd.org/movie/1292052.jpg",
 			"directors": [
 				{
 					"name": "弗兰克·德拉邦特"
@@ -3401,7 +3401,7 @@
 				"2026-08-28(中国大陆)"
 			],
 			"rating": {
-				"count": 3369397,
+				"count": 3375127,
 				"max": 10,
 				"star_count": 5,
 				"value": 9.7
@@ -3417,7 +3417,7 @@
 			"vendor_icons": [
 				"https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
 				"https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png",
-				"https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png"
+				"https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png"
 			],
 			"year": "1994"
 		},
@@ -3506,7 +3506,7 @@
 				"is_dark": true
 			},
 			"controversy_reason": "",
-			"cover_url": "https://dou.img.lithub.cc/movie/26683421.jpg",
+			"cover_url": "https://dou-img.imnerd.org/movie/26683421.jpg",
 			"directors": [
 				{
 					"name": "尹钟彬"
@@ -3536,7 +3536,7 @@
 				"2018-05-11(戛纳电影节)"
 			],
 			"rating": {
-				"count": 266903,
+				"count": 268065,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.8
@@ -3636,7 +3636,7 @@
 				"is_dark": true
 			},
 			"controversy_reason": "",
-			"cover_url": "https://dou.img.lithub.cc/movie/1291831.jpg",
+			"cover_url": "https://dou-img.imnerd.org/movie/1291831.jpg",
 			"directors": [
 				{
 					"name": "马可·图利奥·吉奥达纳"
@@ -3651,7 +3651,7 @@
 			"honor_infos": [
 				{
 					"kind": "movie",
-					"rank": 4,
+					"rank": 5,
 					"title": "意大利爱情片榜",
 					"uri": "douban://douban.com/subject_collection/EC3UOSWUY?type=rank&category=movie&rank_type=film_genre"
 				}
@@ -3668,7 +3668,7 @@
 				"2003-05-20(戛纳电影节)"
 			],
 			"rating": {
-				"count": 91934,
+				"count": 92333,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.3
