@@ -300,6 +300,11 @@ def main(token, repo_name, issue_number=None):
             issue_title = ensure_date_in_title(issue)
             if TABLE_DIR.get(issue_title[:4]):
                 DIR = TABLE_DIR.get(issue_title[:4])
+        # label 为年份时直接定向到对应年度目录（优先于标题推断）
+        for label in labels:
+            if label.name in TABLE_DIR and label.name[:4].isdigit():
+                DIR = TABLE_DIR[label.name]
+                break
         check_dir( DIR["dir"])
         check_dir( DIR["img"])
         save_issue(issue, me)
